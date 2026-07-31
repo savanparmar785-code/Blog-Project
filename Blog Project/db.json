@@ -1,0 +1,139 @@
+{
+  "blogs": [
+    {
+      "id": 1,
+      "title": "Getting Started with React JS",
+      "author": "Alice Johnson",
+      "category": "React",
+      "image": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=800&auto=format&fit=crop",
+      "description": "React JS is a powerful JavaScript library developed by Meta (formerly Facebook) for building user interfaces. It uses a component-based architecture which means you break your UI into small, reusable pieces called components. React uses a virtual DOM to efficiently update and render components when your data changes. In this guide, we will walk through setting up your first React project using Vite, understanding JSX syntax, creating functional components, and managing state using the useState hook. By the end of this tutorial, you will have a solid foundation to start building real-world React applications.",
+      "createdAt": "2024-01-10T08:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "title": "Understanding useState and useEffect Hooks",
+      "author": "Bob Martinez",
+      "category": "React",
+      "image": "https://images.unsplash.com/photo-1587620962725-abab19836100?w=800&auto=format&fit=crop",
+      "description": "React Hooks are special functions that let you use state and other React features inside functional components. The useState hook allows you to add state variables to your component — you call it with an initial value and it returns the current state and a function to update it. The useEffect hook lets you perform side effects such as fetching data, setting up subscriptions, or manually changing the DOM. It runs after every render by default, but you can control when it runs using a dependency array. Understanding these two hooks is essential for every React developer and forms the backbone of modern React development.",
+      "createdAt": "2024-01-15T09:30:00.000Z"
+    },
+    {
+      "id": 3,
+      "title": "Mastering JavaScript ES6 Features",
+      "author": "Carol White",
+      "category": "JavaScript",
+      "image": "https://images.unsplash.com/photo-1516116216624-53e697fedbea?w=800&auto=format&fit=crop",
+      "description": "ES6 (ECMAScript 2015) introduced many powerful features that transformed how JavaScript developers write code. Arrow functions provide a shorter syntax for writing functions and lexically bind the 'this' keyword. Template literals allow you to embed expressions inside string literals using backticks. Destructuring assignment lets you unpack values from arrays or properties from objects into distinct variables. The spread and rest operators provide elegant ways to work with arrays and objects. Promises and async/await make asynchronous code much easier to read and write. Modules allow you to split your code into separate files and import/export functionality between them.",
+      "createdAt": "2024-01-20T10:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "title": "Building REST APIs with Node.js and Express",
+      "author": "David Lee",
+      "category": "Node.js",
+      "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&auto=format&fit=crop",
+      "description": "Node.js is a JavaScript runtime built on Chrome's V8 engine that allows you to run JavaScript on the server side. Express.js is a minimal and flexible Node.js web application framework that provides a robust set of features for web and mobile applications. In this tutorial, we'll build a complete RESTful API from scratch. We'll cover setting up an Express server, creating route handlers for different HTTP methods (GET, POST, PUT, PATCH, DELETE), connecting to a database, implementing middleware for logging and error handling, and testing our API endpoints using tools like Postman or Thunder Client.",
+      "createdAt": "2024-01-25T11:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "title": "CSS Grid and Flexbox Complete Guide",
+      "author": "Emma Davis",
+      "category": "CSS",
+      "image": "https://images.unsplash.com/photo-1507721999472-8ed4421c4af2?w=800&auto=format&fit=crop",
+      "description": "CSS Grid and Flexbox are two powerful layout systems that have revolutionized web design. Flexbox is a one-dimensional layout method for arranging items in rows or columns, ideal for navigation bars, card components, and centering elements. CSS Grid is a two-dimensional layout system that handles both rows and columns simultaneously, perfect for complex page layouts. In this comprehensive guide, we'll explore both systems in depth, covering flex-direction, justify-content, align-items, grid-template-columns, grid-template-rows, grid-area, and many more properties. You'll learn when to use each system and how to combine them for maximum flexibility.",
+      "createdAt": "2024-02-01T08:30:00.000Z"
+    },
+    {
+      "id": 6,
+      "title": "React Router DOM: Navigation in React Apps",
+      "author": "Frank Wilson",
+      "category": "React",
+      "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&auto=format&fit=crop",
+      "description": "React Router DOM is the standard routing library for React applications. It enables client-side routing, meaning you can navigate between different views of your application without triggering a full page reload. This results in a much faster and smoother user experience. We'll explore BrowserRouter which uses the HTML5 history API for clean URLs, Routes and Route components for defining navigation rules, Link and NavLink for creating navigation elements, the useParams hook for accessing URL parameters, useNavigate for programmatic navigation, and nested routes for complex application structures.",
+      "createdAt": "2024-02-05T09:00:00.000Z"
+    },
+    {
+      "id": 7,
+      "title": "Fetch API and Async JavaScript Explained",
+      "author": "Grace Brown",
+      "category": "JavaScript",
+      "image": "https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=800&auto=format&fit=crop",
+      "description": "The Fetch API is a modern interface for making HTTP requests in JavaScript. It provides a cleaner, promise-based alternative to the older XMLHttpRequest. The fetch() function takes a URL as its first argument and returns a Promise that resolves to a Response object. You can then call methods like .json() on the response to parse the data. Combined with async/await syntax, making API calls becomes very readable and maintainable. In this guide, we'll cover making GET, POST, PUT, PATCH, and DELETE requests, handling errors gracefully, setting request headers, sending JSON data in the request body, and working with loading states in React.",
+      "createdAt": "2024-02-10T10:30:00.000Z"
+    },
+    {
+      "id": 8,
+      "title": "Introduction to TypeScript for React Developers",
+      "author": "Henry Clark",
+      "category": "TypeScript",
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=800&auto=format&fit=crop",
+      "description": "TypeScript is a strongly typed superset of JavaScript that compiles to plain JavaScript. It adds optional static typing, classes, and modules to JavaScript, making large-scale application development much more manageable. For React developers, TypeScript provides excellent benefits including better IDE support with autocompletion and error detection, self-documenting code through type annotations, catching bugs at compile time rather than runtime, and improved refactoring capabilities. We'll cover basic types, interfaces, type aliases, generics, typing React props and state, typing event handlers, and using utility types like Partial, Required, and Pick.",
+      "createdAt": "2024-02-15T11:30:00.000Z"
+    },
+    {
+      "id": 9,
+      "title": "State Management with Redux Toolkit",
+      "author": "Isabella Moore",
+      "category": "React",
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&auto=format&fit=crop",
+      "description": "Redux is a predictable state container for JavaScript applications, and Redux Toolkit is the official, opinionated, batteries-included toolset for efficient Redux development. It simplifies most Redux tasks, prevents common mistakes, and makes it easier to write Redux applications. We'll explore the core concepts of Redux: store (single source of truth), actions (plain objects describing what happened), and reducers (pure functions that specify how state changes). With Redux Toolkit, we'll use createSlice to define reducers and actions together, createAsyncThunk for async operations, and the useSelector and useDispatch hooks to connect components to the store.",
+      "createdAt": "2024-02-20T08:00:00.000Z"
+    },
+    {
+      "id": 10,
+      "title": "Building Responsive Websites with CSS",
+      "author": "James Anderson",
+      "category": "CSS",
+      "image": "https://images.unsplash.com/photo-1547658719-da2b51169166?w=800&auto=format&fit=crop",
+      "description": "Responsive web design is an approach where websites are built to provide an optimal viewing and interaction experience across a wide range of devices, from desktop computers to mobile phones. The three core techniques are fluid grids (using percentages instead of fixed units), flexible images (that scale within their containing elements), and media queries (CSS rules that apply based on device characteristics). We'll cover the mobile-first approach, common breakpoints, responsive typography using clamp() and viewport units, creating responsive navigation menus, responsive tables, and performance considerations for mobile devices.",
+      "createdAt": "2024-02-25T09:30:00.000Z"
+    },
+    {
+      "id": 11,
+      "title": "MongoDB and Mongoose for Beginners",
+      "author": "Karen Thomas",
+      "category": "Database",
+      "image": "https://images.unsplash.com/photo-1544383835-bda2bc66a55d?w=800&auto=format&fit=crop",
+      "description": "MongoDB is a NoSQL database that stores data in flexible, JSON-like documents called BSON. Unlike traditional relational databases with tables and rows, MongoDB uses collections and documents. This makes it ideal for modern web applications where data structures can evolve over time. Mongoose is an elegant MongoDB object modeling library for Node.js that provides a schema-based solution to model application data. We'll cover installing and connecting to MongoDB, creating schemas and models with Mongoose, performing CRUD operations, data validation, population (joining documents), indexing for performance, and best practices for production applications.",
+      "createdAt": "2024-03-01T10:00:00.000Z"
+    },
+    {
+      "id": 12,
+      "title": "Git and GitHub Workflow for Developers",
+      "author": "Liam Jackson",
+      "category": "Tools",
+      "image": "https://images.unsplash.com/photo-1556075798-4825dfaaf498?w=800&auto=format&fit=crop",
+      "description": "Git is a distributed version control system that tracks changes in your code and allows multiple developers to work on the same project simultaneously without conflicts. GitHub is a cloud-based hosting service for Git repositories that adds collaboration features like pull requests, code reviews, and issue tracking. In this guide, we'll cover the fundamental Git commands: init, clone, add, commit, push, pull, branch, merge, and rebase. We'll explore a professional Git workflow including feature branching, writing meaningful commit messages, creating pull requests, resolving merge conflicts, and using .gitignore to exclude sensitive files from version control.",
+      "createdAt": "2024-03-05T11:00:00.000Z"
+    },
+    {
+      "id": 13,
+      "title": "Deploying React Apps to Vercel and Netlify",
+      "author": "Mia Thompson",
+      "category": "Deployment",
+      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&auto=format&fit=crop",
+      "description": "Deploying your React application makes it accessible to users worldwide via the internet. Vercel and Netlify are the two most popular platforms for hosting frontend applications, offering generous free tiers and seamless integration with GitHub. We'll walk through deploying to both platforms step by step. For Vercel, we'll connect your GitHub repository, configure build settings, set environment variables, and set up custom domains. For Netlify, we'll explore continuous deployment, serverless functions, form handling, and split testing. We'll also cover environment variables for different deployment environments and performance optimization techniques.",
+      "createdAt": "2024-03-10T08:30:00.000Z"
+    },
+    {
+      "id": 14,
+      "title": "React Performance Optimization Techniques",
+      "author": "Noah Garcia",
+      "category": "React",
+      "image": "https://images.unsplash.com/photo-1504639725590-34d0984388bd?w=800&auto=format&fit=crop",
+      "description": "As your React application grows, performance optimization becomes critical to ensure a smooth user experience. React provides several built-in tools and techniques to prevent unnecessary re-renders and optimize rendering performance. We'll explore React.memo for memoizing functional components, useMemo for caching expensive computed values, useCallback for memoizing callback functions, lazy loading and code splitting with React.lazy and Suspense, virtualization for long lists using libraries like react-window, optimizing images and assets, analyzing performance with React DevTools Profiler, and understanding reconciliation and the virtual DOM diffing algorithm.",
+      "createdAt": "2024-03-15T09:00:00.000Z"
+    },
+    {
+      "id": 15,
+      "title": "Building Forms in React with Validation",
+      "author": "Olivia Martinez",
+      "category": "React",
+      "image": "https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=800&auto=format&fit=crop",
+      "description": "Forms are one of the most common and important elements in web applications, handling user input for everything from login screens to complex data entry. In React, there are two approaches: controlled components where form data is handled by React state, and uncontrolled components where form data is handled by the DOM itself. We'll focus on controlled components as they provide better control and validation capabilities. We'll cover handling different input types, implementing real-time validation, displaying error messages, form submission handling, preventing default browser behavior, and integrating with popular form libraries like React Hook Form and Formik for more complex scenarios.",
+      "createdAt": "2024-03-20T10:30:00.000Z"
+    }
+  ]
+}
